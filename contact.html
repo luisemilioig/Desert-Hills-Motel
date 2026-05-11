@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">            
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desert Hills Motel</title>
+    <link rel="stylesheet" href="styles.css">
+</head> 
+
+<body>
+
+<header id="main-header">
+
+    <div class="top-bar container">
+        <div class="logo">
+            <img src="images/dhmlogob.png" alt="Desert Hills Motel Logo">
+            Desert Hills Motel
+        </div>
+
+       <button class="btn btn-dark" onclick="location.href='booking.html'">Book Here</button>
+    </div>
+
+</header>
+<nav class="container">
+    <ul class="nav-list">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="rooms.html">Rooms</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html"class="active">Contact</a></li>
+        <li><a href="location.html">Location</a></li>
+    </ul>
+</nav>
+
+<main>
+
+<section id="contact-page" class="container">
+
+    <h1>Contact Us</h1>
+    <p class="contact-intro">
+        Have a question about your stay? Our team is here to help with reservations,
+        policies, and general inquiries.
+    </p>
+
+    <div class="contact-layout">
+
+        <!-- LEFT: FORM -->
+        <form class="contact-form">
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="fname">First Name</label>
+                    <input type="text" id="fname" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="lname">Last Name</label>
+                    <input type="text" id="lname" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone">
+                </div>
+            </div>
+
+            <div class="form-group full-width">
+                <label for="message">Message</label>
+                <textarea id="message" rows="6" required></textarea>
+            </div>
+
+            <p class="response-note">
+                We typically respond within 24 hours. For urgent matters,
+                please call (702) 309-5891.
+            </p>
+
+            <button type="submit" class="btn btn-dark">Send Message</button>
+
+        </form>
+
+
+        <!-- RIGHT: FAQ + POLICIES -->
+        <div class="contact-info">
+
+            <div class="info-block">
+                <h3>Frequently Asked Questions</h3>
+
+                <div class="faq-item">
+                    <h4>What time is check-in and check-out?</h4>
+                    <p>Check-in begins at 3:00 PM. Check-out is before 11:00 AM.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>Is parking available?</h4>
+                    <p>Yes. Complimentary on-site parking is available for all registered guests.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>Do you allow early check-in?</h4>
+                    <p>Early check-in may be available upon request, based on room availability.</p>
+                </div>
+            </div>
+
+            <div class="info-block">
+                <h3>Policies</h3>
+
+                <p><strong>Cancellation:</strong> 48-hour notice required for full refund.</p>
+                <p><strong>Smoking:</strong> All rooms are non-smoking.</p>
+                <p><strong>Pets:</strong> Pets are not permitted.</p>
+                <p><strong>Check-In Requirements:</strong> Valid government ID and credit card required.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+<footer>
+    <div class="container footer-content">
+
+        <!-- Left: Logo -->
+        <div class="footer-logo">
+             <img src="images/dhmlogob.png" alt="Desert Hills Motel Logo">
+             Desert Hills Motel
+        </div>
+
+        <!-- Middle: Links styled as nav buttons -->
+        <div class="footer-links">
+            <a href="contact.html" class="footer-btn">Contact Us</a>
+            <a href="https://dtlv.com" target="_blank" rel="noopener" class="footer-btn">Partners</a>
+        </div>
+
+        <!-- Right: Business Info -->
+        <div class="footer-business-info">
+            <p>1234 Fremont Street, Las Vegas, NV 89101</p>
+            <p>Reservation@vegas-motel.com</p>
+            <p>(702) 309-5891</p>
+            <p>Mon-Fri 9:00 AM - 6:00 PM</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Desert Hills Motel. All rights reserved.</p>
+    </div>
+</footer>
